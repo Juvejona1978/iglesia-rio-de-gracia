@@ -115,7 +115,10 @@
     "estudios_p": "Abrimos la Biblia juntos de forma sencilla. No necesitas saber mucho: solo traer tus preguntas y ganas de aprender.",
     "curriculum_t": "Currículos de escuela dominical",
     "curriculum_p": "Clases bíblicas para consultar, usar e imprimir. Comienza con La gran historia de Dios: 13 semanas para niños de 8 a 12 años, en español e inglés.",
-    "curriculum_boton": "Ver los currículos"
+    "curriculum_boton": "Ver los currículos",
+    "verbo_t": "Verbo Biblia",
+    "verbo_p": "Sitio amigo con recursos gratuitos para estudiar la Biblia, leer devocionales y disfrutar de historias y juegos bíblicos en familia.",
+    "verbo_boton": "Visitar Verbo Biblia"
   },
   "visita": {
     "titulo": "Visítanos",
